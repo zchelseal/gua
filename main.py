@@ -1,3 +1,6 @@
+from logging import raiseExceptions
+
+from hexagrams import load_hexagrams, lookup_hexagram
 import random
 import sys
 from typing import NamedTuple
@@ -114,6 +117,13 @@ def run_tests():  # TODO: refactor
     assert rendered.count("×") == 2
     assert len(rendered.splitlines()) == HEXAGRAM_LINES + 1
 
+    # basic look up of hexagrams (all moving yang lines: 乾 -> 坤)
+    hg = calculate_hexagram((9,) * HEXAGRAM_LINES)
+    hexagrams = load_hexagrams()
+
+    assert lookup_hexagram(hg.primary, hexagrams)["name"] == "乾"
+    assert lookup_hexagram(hg.primary ^ hg.moving_lines, hexagrams)["name"] == "坤"
+
 
 if __name__ == "__main__":
     run_tests()
@@ -138,11 +148,24 @@ if __name__ == "__main__":
         print(format_toss(len(totals), toss))
 
     # Now that all 6 lines have been generated, calculate the hexagram
-    hg = calculate_hexagram(tuple(totals))
+    hg = calculate_hexagram(tuple([9, 9, 9, 9, 9, 9]))
     print("Here are your hexagrams")
     print(render_hexagram(hg))
 
-    # TODO: remove these after we're confident in correctness
-    print(f"Primary: {hg.primary:06b}")
-    print(f"Moving: {hg.moving_lines:06b}")
-    print(f"Transformed: {hg.primary ^ hg.moving_lines:06b}")
+    # load their corresponding text
+    hexagrams = load_hexagrams()
+    primary = lookup_hexagram(hg.primary, hexagrams)
+    if not primary:  # shouldn't happen in theory
+        print("This hexagram hasn't been added to the reference data yet.")
+        sys.exit(1)
+    print("Primary hexagram (本卦):")
+    print(f"#{primary['number']} {primary['name']}: {primary['judgment']}")
+
+    if hg.moving_lines == 0:
+        print("No moving lines. Your transformed hexagon is the same as primary hexagram; focus on its judgment.")
+        sys.exit(1)
+
+    transformed = lookup_hexagram(hg.primary ^ hg.moving_lines, hexagrams)
+    print("Transformed hexagram (变卦):")
+    print(f"#{transformed['number']} {transformed['name']}: {transformed['judgment']}")
+    # TODO: look up moving lines
