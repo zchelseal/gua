@@ -1,4 +1,6 @@
+import sys
 from typing import NamedTuple
+import random
 
 HEXAGRAM_LINES = 6
 
@@ -59,10 +61,18 @@ def calculate_hexagram(totals: tuple[int, ...]) -> Hexagram:
     return Hexagram(primary, moving_lines)
 
 
-if __name__ == "__main__":
-    hg = calculate_hexagram((7, 8, 9, 7, 6, 8))
-    print(f"{hg.primary:06b}", f"{hg.moving_lines:06b}")
+def toss_3_coins() -> tuple[int, ...]:
+    # 3 denotes head (yang) and 2 denotes tails (yin)
+    # Note: why not 1 and 0? because 3 and 2 follows the IChing divination convention
+    return tuple(random.randint(2, 3) for _ in range(3))
 
+
+def format_toss(round: int, toss: tuple[int, ...]) -> str:
+    coins = " ".join("H" if coin == 3 else "T" for coin in toss)
+    return f"Line {round}: {coins} ({sum(toss)})"
+
+
+def run_tests():  # TODO: refactor
     # uniform lines test all-yin/yang & all-moving/stable cases
     assert calculate_hexagram((7,) * 6) == Hexagram(0b111111, 0)
     assert calculate_hexagram((8,) * 6) == Hexagram(0b000000, 0)
@@ -71,3 +81,34 @@ if __name__ == "__main__":
 
     # mixed lines test whether each toss maps to the correct bit position
     assert calculate_hexagram((7, 8, 9, 7, 6, 8)) == Hexagram(0b001101, 0b010100)
+
+    assert format_toss(1, (2, 3, 2)) == "Line 1: T H T (7)"
+
+
+if __name__ == "__main__":
+    run_tests()
+
+    totals = []
+
+    input("Enter the question you have in mind:")
+    print("Now we're going to toss 3 coins, 6 times in total.")
+
+    while len(totals) < HEXAGRAM_LINES:
+        answer = input("Press Enter to toss, or 'q' to quit: ").strip().lower()
+
+        if answer == "q":
+            print("Goodbye!")
+            sys.exit(0)
+        if answer:
+            print("Invalid input :(")
+            continue
+
+        toss = toss_3_coins()
+        totals.append(sum(toss))
+        print(format_toss(len(totals), toss))
+
+    # Now that all 6 lines have been generated, calculate the hexagram
+    hg = calculate_hexagram(tuple(totals))
+    print(f"Primary: {hg.primary:06b}")
+    print(f"Moving: {hg.moving_lines:06b}")
+    print(f"Transformed: {hg.primary ^ hg.moving_lines:06b}")
