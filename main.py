@@ -1,6 +1,6 @@
+import random
 import sys
 from typing import NamedTuple
-import random
 
 HEXAGRAM_LINES = 6
 
@@ -69,7 +69,29 @@ def toss_3_coins() -> tuple[int, ...]:
 
 def format_toss(round: int, toss: tuple[int, ...]) -> str:
     coins = " ".join("H" if coin == 3 else "T" for coin in toss)
-    return f"Line {round}: {coins} ({sum(toss)})"
+    return f"Line {round}: {coins}"
+
+
+def render_hexagram(hg: Hexagram) -> str:
+    """
+    Render the primary (本卦) and transformed (变卦) hexagrams side by side
+    ○ marks moving yang (9); × marks moving yin (6).
+    """
+    transformed = hg.primary ^ hg.moving_lines
+    rows = ["Primary           Transformed"]
+
+    for i in reversed(range(HEXAGRAM_LINES)):
+        yang = (hg.primary >> i) & 1
+        moving = (hg.moving_lines >> i) & 1
+        changed_yang = (transformed >> i) & 1
+
+        primary_line = "─────────" if yang else "──── ────"
+        transformed_line = "─────────" if changed_yang else "──── ────"
+
+        marker = ("○" if yang else "×") if moving else " "
+        rows.append(f"{primary_line} {marker}       {transformed_line}")
+
+    return "\n".join(rows)
 
 
 def run_tests():  # TODO: refactor
@@ -82,7 +104,15 @@ def run_tests():  # TODO: refactor
     # mixed lines test whether each toss maps to the correct bit position
     assert calculate_hexagram((7, 8, 9, 7, 6, 8)) == Hexagram(0b001101, 0b010100)
 
-    assert format_toss(1, (2, 3, 2)) == "Line 1: T H T (7)"
+    assert format_toss(1, (2, 3, 2)) == "Line 1: T H T"
+
+    # render hexagrams that include 2 moving yin lines and 1 moving yang line
+    hg = calculate_hexagram((6, 7, 8, 7, 6, 9))
+    rendered = render_hexagram(hg)
+
+    assert rendered.count("○") == 1
+    assert rendered.count("×") == 2
+    assert len(rendered.splitlines()) == HEXAGRAM_LINES + 1
 
 
 if __name__ == "__main__":
@@ -109,6 +139,10 @@ if __name__ == "__main__":
 
     # Now that all 6 lines have been generated, calculate the hexagram
     hg = calculate_hexagram(tuple(totals))
+    print("Here are your hexagrams")
+    print(render_hexagram(hg))
+
+    # TODO: remove these after we're confident in correctness
     print(f"Primary: {hg.primary:06b}")
     print(f"Moving: {hg.moving_lines:06b}")
     print(f"Transformed: {hg.primary ^ hg.moving_lines:06b}")
