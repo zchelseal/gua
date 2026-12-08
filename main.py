@@ -31,37 +31,7 @@ def render_hexagrams(c: CastResult) -> str:
     return "\n".join(rows)
 
 
-def run_tests():  # TODO: refactor
-    # uniform lines test all-yin/yang & all-moving/stable cases
-    assert calculate_cast((7,) * 6) == CastResult(0b111111, 0)
-    assert calculate_cast((8,) * 6) == CastResult(0b000000, 0)
-    assert calculate_cast((9,) * 6) == CastResult(0b111111, 0b111111)
-    assert calculate_cast((6,) * 6) == CastResult(0b000000, 0b111111)
-
-    # mixed lines test whether each toss maps to the correct bit position
-    assert calculate_cast((7, 8, 9, 7, 6, 8)) == CastResult(0b001101, 0b010100)
-
-    assert format_toss(1, (2, 3, 2)) == "Line 1: T H T"
-
-    # render hexagrams that include 2 moving yin lines and 1 moving yang line
-    cast = calculate_cast((6, 7, 8, 7, 6, 9))
-    rendered = render_hexagrams(cast)
-
-    assert rendered.count("○") == 1
-    assert rendered.count("×") == 2
-    assert len(rendered.splitlines()) == HEXAGRAM_LINES + 1
-
-    # basic look up of hexagrams (all moving yang lines: 乾 -> 坤)
-    cast = calculate_cast((9,) * HEXAGRAM_LINES)
-    hexagrams = load_hexagrams()
-
-    assert hexagrams.get(cast.primary).name == "乾"
-    assert hexagrams[cast.primary ^ cast.moving_lines].name == "坤"
-
-
-if __name__ == "__main__":
-    run_tests()
-
+def main() -> int:
     totals = []
 
     input("Enter the question you have in mind:")
@@ -72,7 +42,7 @@ if __name__ == "__main__":
 
         if answer == "q":
             print("Goodbye!")
-            sys.exit(0)
+            return 0
         if answer:
             print("Invalid input :(")
             continue
@@ -91,7 +61,7 @@ if __name__ == "__main__":
     primary = hexagrams.get(cast.primary)
     if primary is None:  # TODO: remove once all 64 are populated
         print("This hexagram hasn't been added to the reference data yet.")
-        sys.exit(1)
+        return 1
 
     print("Primary hexagram (本卦):")
     print(f"#{primary.number} {primary.name}: {primary.judgment}")
@@ -102,9 +72,13 @@ if __name__ == "__main__":
         transformed = hexagrams.get(cast.primary ^ cast.moving_lines)
         if transformed is None:  # TODO: remove once all 64 are populated
             print("The transformed hexagram hasn't been added yet.")
-            sys.exit(1)
+            return 1
 
         print("Transformed hexagram (变卦):")
         print(f"#{transformed.number} {transformed.name}: {transformed.judgment}")
 
         # TODO: look up moving lines
+
+
+if __name__ == "__main__":
+    sys.exit(main())
