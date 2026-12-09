@@ -1,7 +1,7 @@
 import sys
 
 from calculation import HEXAGRAM_LINES, calculate_cast, toss_3_coins
-from display import format_toss, render_hexagrams, format_hexagram
+from display import format_toss, render_hexagrams, format_hexagram, format_moving_lines
 from reference import load_hexagrams
 
 
@@ -42,14 +42,15 @@ def main() -> int:
     if cast.moving_lines == 0:
         print("No moving lines. Focus on the primary hexagram's judgment.")
     else:
+        print(format_moving_lines(cast, primary))
+        print()
+
         transformed = hexagrams.get(cast.primary ^ cast.moving_lines)
         if transformed is None:  # TODO: remove once all 64 are populated
             print("The transformed hexagram hasn't been added yet.")
             return 1
 
         print(format_hexagram(transformed))
-
-        # TODO: look up moving lines
 
 
 if __name__ == "__main__":

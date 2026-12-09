@@ -1,4 +1,4 @@
-from calculation import HEXAGRAM_LINES, CastResult
+from calculation import HEXAGRAM_LINES, CastResult, get_moving_lines
 from reference import Hexagram
 
 
@@ -15,6 +15,21 @@ def format_hexagram(hexagram: Hexagram) -> str:
         hexagram.judgment,
         hexagram.judgment_en,
     ])
+
+
+def format_moving_lines(cast: CastResult, primary: Hexagram) -> str:
+    """Format the moving lines in Chinese and English, bottom to top."""
+    rows = ["Moving lines (动爻)"]
+
+    for i in get_moving_lines(cast):
+        rows.extend([
+            "",
+            f"Line {i + 1}",
+            primary.lines[i],
+            primary.lines_en[i],
+        ])
+
+    return "\n".join(rows)
 
 
 def render_hexagrams(c: CastResult) -> str:

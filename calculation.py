@@ -23,6 +23,13 @@ class CastResult(NamedTuple):
     moving_lines: int
 
 
+def get_moving_lines(cast: CastResult) -> list[int]:
+    return [
+        i for i in range(HEXAGRAM_LINES)
+        if (cast.moving_lines >> i) & 1
+    ]
+
+
 def is_yang(total: int) -> bool:
     """
     Determine yin/yang from the sum of three coin tosses.
