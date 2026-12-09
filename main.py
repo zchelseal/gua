@@ -1,7 +1,7 @@
 import sys
 
 from calculation import HEXAGRAM_LINES, calculate_cast, toss_3_coins
-from display import format_toss, render_hexagrams
+from display import format_toss, render_hexagrams, format_hexagram
 from reference import load_hexagrams
 
 
@@ -37,8 +37,7 @@ def main() -> int:
         print("This hexagram hasn't been added to the reference data yet.")
         return 1
 
-    print("Primary hexagram (本卦):")
-    print(f"#{primary.number} {primary.name}: {primary.judgment}")
+    print(format_hexagram(primary))
 
     if cast.moving_lines == 0:
         print("No moving lines. Focus on the primary hexagram's judgment.")
@@ -48,8 +47,7 @@ def main() -> int:
             print("The transformed hexagram hasn't been added yet.")
             return 1
 
-        print("Transformed hexagram (变卦):")
-        print(f"#{transformed.number} {transformed.name}: {transformed.judgment}")
+        print(format_hexagram(transformed))
 
         # TODO: look up moving lines
 

@@ -1,6 +1,7 @@
 import unittest
 
 from calculation import CastResult, calculate_cast
+from display import format_hexagram
 from main import format_toss, render_hexagrams
 from reference import load_hexagrams
 
@@ -37,6 +38,16 @@ class TestGua(unittest.TestCase):
 
         self.assertEqual(hexagrams[cast.primary].name, "乾")
         self.assertEqual(hexagrams[cast.primary ^ cast.moving_lines].name, "坤")
+
+    def test_format_hexagram(self):
+        hexagrams = load_hexagrams()
+        qian = hexagrams[0b111111]
+        result = format_hexagram(qian)
+
+        self.assertIn(qian.name, result)
+        self.assertIn(qian.name_en, result)
+        self.assertIn(qian.judgment, result)
+        self.assertIn(qian.judgment_en, result)
 
 
 if __name__ == "__main__":
