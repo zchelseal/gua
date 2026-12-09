@@ -1,8 +1,7 @@
 import unittest
 
 from calculation import CastResult, calculate_cast, HEXAGRAM_LINES
-from display import format_hexagram
-from main import format_toss, render_hexagrams
+from display import format_hexagram, format_toss, render_hexagrams
 from reference import load_hexagrams
 from reading import build_reading, select_passages, SelectedPassage
 

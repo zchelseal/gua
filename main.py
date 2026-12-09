@@ -1,57 +1,76 @@
 import sys
 
-from calculation import HEXAGRAM_LINES, calculate_cast, toss_3_coins
+from rich.console import Console
+
+from calculation import calculate_cast
 from display import (
-    format_toss,
-    render_hexagrams,
-    format_hexagram,
-    format_passages,
+    cast_interactively,
+    animate_transformation,
+    show_context,
+    show_interpretation,
+    show_reflection,
+    pause,
 )
 from reference import load_hexagrams
 from reading import build_reading, select_passages
 
 
 def main() -> int:
-    totals = []
+    console = Console()
 
-    input("Enter the question you have in mind:")
-    print("Now we're going to toss 3 coins, 6 times in total.")
+    console.print()
+    console.rule("[bold yellow]易 · GUA[/bold yellow]")
+    console.print(
+        "[dim]A moment of reflection through the I Ching.[/dim]\n"
+    )
 
-    while len(totals) < HEXAGRAM_LINES:
-        answer = input("Press Enter to toss, or 'q' to quit: ").strip().lower()
+    question = input("Enter the question you have in mind: ")
 
-        if answer == "q":
-            print("Goodbye!")
-            return 0
-        if answer:
-            print("Invalid input :(")
-            continue
+    console.print()
+    console.print("Hold your question in mind as you cast the six lines.")
+    console.print("The hexagram is constructed from bottom to top.\n")
 
-        toss = toss_3_coins()
-        totals.append(sum(toss))
-        print(format_toss(len(totals), toss))
+    totals = cast_interactively(console)
 
-    # Now that all 6 lines have been generated, calculate the hexagram
-    cast = calculate_cast(tuple(totals))
-    print("Here are your hexagrams")
-    print(render_hexagrams(cast))
+    if totals is None:
+        console.print("Goodbye!")
+        return 0
 
-    # Construct the reading and select passages for interpretation
+    cast = calculate_cast(totals)
     hexagrams = load_hexagrams()
     reading = build_reading(cast, hexagrams)
     passages = select_passages(reading)
 
-    print()
-    print(f"Primary 本卦: {format_hexagram(reading.primary)}")
+    pause(
+        console,
+        "Casting complete. Press Enter to reveal your hexagrams...",
+    )
+    animate_transformation(console, cast)
 
-    if cast.moving_lines:
-        print(f"Transformed 变卦: {format_hexagram(reading.transformed)}")
+    pause(
+        console,
+        "Press Enter to explore your hexagrams...",
+    )
+    show_context(console, reading)
 
-    print()
-    print(format_passages(reading, passages))
+    pause(
+        console,
+        "Press Enter to reveal your interpretation...",
+    )
+    show_interpretation(console, reading, passages)
+
+    pause(
+        console,
+        "Press Enter when you're ready to reflect...",
+    )
+    show_reflection(console, question)
 
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except (KeyboardInterrupt, EOFError):
+        print("\nGoodbye!")
+        sys.exit(0)
