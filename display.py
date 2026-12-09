@@ -1,5 +1,6 @@
-from calculation import HEXAGRAM_LINES, CastResult, get_moving_lines
+from calculation import HEXAGRAM_LINES, CastResult
 from reference import Hexagram
+from reading import Reading, SelectedPassage
 
 
 def format_toss(round: int, toss: tuple[int, ...]) -> str:
@@ -8,25 +9,40 @@ def format_toss(round: int, toss: tuple[int, ...]) -> str:
 
 
 def format_hexagram(hexagram: Hexagram) -> str:
-    """Format a hexagram's name and judgment in Chinese and English."""
-    return "\n".join([
-        f"#{hexagram.number} {hexagram.name} — {hexagram.name_en}",
-        "卦辞 · Judgment",
-        hexagram.judgment,
-        hexagram.judgment_en,
-    ])
+    """Format a hexagram's number and bilingual name."""
+    return f"#{hexagram.number} {hexagram.name} — {hexagram.name_en}"
 
 
-def format_moving_lines(cast: CastResult, primary: Hexagram) -> str:
-    """Format the moving lines in Chinese and English, bottom to top."""
-    rows = ["Moving lines (动爻)"]
+def format_passages(
+        reading: Reading,
+        passages: tuple[SelectedPassage, ...],
+) -> str:
+    """Format selected passages in interpretation priority order."""
+    rows = ["Selected passages (占辞)"]
 
-    for i in get_moving_lines(cast):
+    for passage in passages:
+        if passage.source == "primary":
+            hg = reading.primary
+            source = "本卦 · Primary"
+        else:
+            hg = reading.transformed
+            source = "变卦 · Transformed"
+
+        match passage.type:
+            case "judgment":
+                label = "卦辞 · Judgment"
+            case "line":
+                assert passage.line_index is not None
+                label = f"爻辞 · Line {passage.line_index + 1}"
+            case "special":
+                label = "用九" if hg.name == "乾" else "用六"
+
         rows.extend([
             "",
-            f"Line {i + 1}",
-            primary.lines[i],
-            primary.lines_en[i],
+            f"{source} — {hg.name}",
+            label,
+            passage.text,
+            passage.text_en,
         ])
 
     return "\n".join(rows)

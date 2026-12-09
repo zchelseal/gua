@@ -1,8 +1,14 @@
 import sys
 
 from calculation import HEXAGRAM_LINES, calculate_cast, toss_3_coins
-from display import format_toss, render_hexagrams, format_hexagram, format_moving_lines
+from display import (
+    format_toss,
+    render_hexagrams,
+    format_hexagram,
+    format_passages,
+)
 from reference import load_hexagrams
+from reading import build_reading, select_passages
 
 
 def main() -> int:
@@ -30,27 +36,21 @@ def main() -> int:
     print("Here are your hexagrams")
     print(render_hexagrams(cast))
 
-    # load their corresponding text
+    # Construct the reading and select passages for interpretation
     hexagrams = load_hexagrams()
-    primary = hexagrams.get(cast.primary)
-    if primary is None:  # TODO: remove once all 64 are populated
-        print("This hexagram hasn't been added to the reference data yet.")
-        return 1
+    reading = build_reading(cast, hexagrams)
+    passages = select_passages(reading)
 
-    print(format_hexagram(primary))
+    print()
+    print(f"Primary 本卦: {format_hexagram(reading.primary)}")
 
-    if cast.moving_lines == 0:
-        print("No moving lines. Focus on the primary hexagram's judgment.")
-    else:
-        print(format_moving_lines(cast, primary))
-        print()
+    if cast.moving_lines:
+        print(f"Transformed 变卦: {format_hexagram(reading.transformed)}")
 
-        transformed = hexagrams.get(cast.primary ^ cast.moving_lines)
-        if transformed is None:  # TODO: remove once all 64 are populated
-            print("The transformed hexagram hasn't been added yet.")
-            return 1
+    print()
+    print(format_passages(reading, passages))
 
-        print(format_hexagram(transformed))
+    return 0
 
 
 if __name__ == "__main__":
