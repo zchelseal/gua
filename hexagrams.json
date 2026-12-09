@@ -1,14 +1,30 @@
 {
   "_meta": {
-    "source": "https://github.com/shengyustudio/i-ching-hexagrams",
-    "credit": "FateTown (fatetown.com)",
-    "license": "CC BY 4.0",
-    "notes": "Lines are ordered bottom to top (初爻 to 上爻)."
+    "sources": [
+      {
+        "name": "FateTown / ShengyuStudio I Ching dataset",
+        "url": "https://github.com/shengyustudio/i-ching-hexagrams",
+        "credit": "FateTown (https://fatetown.com)",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "name": "The Ask Yi I Ching, Edition 2 (v2.0.0)",
+        "url": "https://github.com/manpoai/ask-yi-i-ching",
+        "credit": "The Ask Yi I Ching, translated by manpo (https://askyi.app)",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "modifications": "Merged by King Wen number; converted FateTown line labels into ordered arrays; selected Ask Yi English passages by line position. Original Chinese text is from FateTown, not Ask Yi.",
+    "notes": "JSON keys represent six lines top-to-bottom; line arrays are ordered bottom-to-top (初爻 to 上爻)."
   },
   "111111": {
     "number": 1,
     "name": "乾",
+    "name_en": "The Creative",
     "judgment": "元亨利贞。",
+    "judgment_en": "Supreme. Successful. Favorable. Steadfast.",
     "lines": [
       "潜龙勿用。",
       "见龙在田，利见大人。",
@@ -17,12 +33,23 @@
       "飞龙在天，利见大人。",
       "亢龙有悔。"
     ],
-    "special": "见群龙无首，吉。"
+    "lines_en": [
+      "Hidden dragon. Do not act.",
+      "A dragon appears in the field. It is favorable to see the great person.",
+      "The noble one is tireless all day long and still watchful at nightfall. Danger, but no harm.",
+      "Now leaping, now staying in the deep. No harm.",
+      "A flying dragon in the sky. It is favorable to see the great person.",
+      "A dragon that has flown too high. There will be regret."
+    ],
+    "special": "见群龙无首，吉。",
+    "special_en": "A host of dragons appears with no leader. Good fortune."
   },
   "000000": {
     "number": 2,
     "name": "坤",
+    "name_en": "The Receptive",
     "judgment": "元亨，利牝马之贞。君子有攸往，先迷后得主，利。西南得朋，东北丧朋。安贞吉。",
+    "judgment_en": "Supreme success. It is favorable to hold steadfast like a mare. The noble one has somewhere to go. Taking the lead, he goes astray; following, he finds his way. Favorable. In the southwest, friends are gained; in the northeast, friends are lost. Holding steadfast in calm brings good fortune.",
     "lines": [
       "履霜，坚冰至。",
       "直方大，不习无不利。",
@@ -31,12 +58,23 @@
       "黄裳，元吉。",
       "龙战于野，其血玄黄。"
     ],
-    "special": "利永贞。"
+    "lines_en": [
+      "Treading on frost. Solid ice is coming.",
+      "Straight, square, great. Without artifice, nothing is unfavorable.",
+      "Brilliance kept within. The divination is favorable. If one serves the king, there is no achievement, but there is a good end.",
+      "A sack tied shut. No harm, no praise.",
+      "A yellow garment. Supreme good fortune.",
+      "Dragons battle in the wild. Their blood runs dark and yellow."
+    ],
+    "special": "利永贞。",
+    "special_en": "It is favorable to hold steadfast forever."
   },
   "010001": {
     "number": 3,
     "name": "屯",
+    "name_en": "Difficulty at the Beginning",
     "judgment": "元亨利贞。勿用有攸往，利建侯。",
+    "judgment_en": "Supreme success. The divination is favorable. Do not set out anywhere. It is favorable to set great aims.",
     "lines": [
       "磐桓，利居贞，利建侯。",
       "屯如邅如，乘马班如。匪寇婚媾，女子贞不字，十年乃字。",
@@ -44,12 +82,22 @@
       "乘马班如，求婚媾，往吉，无不利。",
       "屯其膏，小贞吉，大贞凶。",
       "乘马班如，泣血涟如。"
+    ],
+    "lines_en": [
+      "A great rock presses down. It is favorable to stay steadfast. It is favorable to set great aims.",
+      "Held back, turning in place. Riders on horseback linger. They are not robbers; they come for a bride. The young woman holds steadfast and does not marry. After ten years she marries.",
+      "Pursuing the deer without a forester, one only ends up deep in the woods. The noble one judges it better to give up. Going on brings trouble.",
+      "Riders on horseback gather, seeking marriage. Going brings good fortune. Nothing is unfavorable.",
+      "Bounty is about to be spread. For the small, holding steadfast brings good fortune. For the great, hold steadfast to guard against misfortune.",
+      "Riders on horseback press forward. Tears of blood flow in streams."
     ]
   },
   "100010": {
     "number": 4,
     "name": "蒙",
+    "name_en": "Youthful Folly",
     "judgment": "亨。匪我求童蒙，童蒙求我。初筮告，再三渎，渎则不告。利贞。",
+    "judgment_en": "Success. It is not I who seek the young and ignorant; the young and ignorant seek me. At the first divination, an answer is given. To ask a second and a third time is disrespect, and disrespect gets no answer. The divination is favorable.",
     "lines": [
       "发蒙，利用刑人，用说桎梏，以往吝。",
       "包蒙吉，纳妇吉，子克家。",
@@ -57,12 +105,22 @@
       "困蒙，吝。",
       "童蒙，吉。",
       "击蒙，不利为寇，利御寇。"
+    ],
+    "lines_en": [
+      "Opening up the ignorant. It is favorable to use discipline, as on a wrongdoer. To take off the shackles and let things run on brings trouble.",
+      "Embracing the ignorant: good fortune. Taking a wife: good fortune. The son is able to run the household.",
+      "Do not take this woman as a wife. She sees a man of wealth and does not keep herself. Nothing is favorable.",
+      "Trapped in ignorance. Trouble.",
+      "The young and ignorant. Good fortune.",
+      "Striking at ignorance. It is not favorable to act as a robber. It is favorable to ward off robbers."
     ]
   },
   "010111": {
     "number": 5,
     "name": "需",
+    "name_en": "Waiting",
     "judgment": "有孚，光亨，贞吉。利涉大川。",
+    "judgment_en": "There is sincerity. Bright success. The divination is auspicious. It is favorable to cross the great river.",
     "lines": [
       "需于郊，利用恒，无咎。",
       "需于沙，小有言，终吉。",
@@ -70,12 +128,22 @@
       "需于血，出自穴。",
       "需于酒食，贞吉。",
       "入于穴，有不速之客三人来，敬之终吉。"
+    ],
+    "lines_en": [
+      "Waiting in the outskirts. It is favorable to stay constant. No harm.",
+      "Waiting on the sand. There are a few words of reproach. Good fortune in the end.",
+      "Waiting in the mud. This invites robbers to come.",
+      "Waiting in blood. Out of the pit.",
+      "Waiting with wine and food. The divination is auspicious.",
+      "Into the cave. Three uninvited guests arrive. Treat them with respect. Good fortune in the end."
     ]
   },
   "111010": {
     "number": 6,
     "name": "讼",
+    "name_en": "Conflict",
     "judgment": "有孚，窒惕，中吉，终凶。利见大人，不利涉大川。",
+    "judgment_en": "There is sincerity, but it is blocked. Be wary. Holding to the middle brings good fortune. Carrying it through to the end brings misfortune. It is favorable to see the great person. It is not favorable to cross the great river.",
     "lines": [
       "不永所事，小有言，终吉。",
       "不克讼，归而逋，其邑人三百户，无眚。",
@@ -83,12 +151,22 @@
       "不克讼，复即命，渝安贞，吉。",
       "讼，元吉。",
       "或锡之鞶带，终朝三褫之。"
+    ],
+    "lines_en": [
+      "Do not drag the matter out. There are a few words of reproach. Good fortune in the end.",
+      "Unable to win the dispute, he goes back and slips away to a town of three hundred households. No calamity.",
+      "Living on old virtue. Holding steadfast, there is danger, but good fortune in the end. If one serves the king, there is no achievement.",
+      "Unable to win the dispute, he turns back, accepts what is ordained, and changes. Divining about peace: auspicious.",
+      "The dispute. Supreme good fortune.",
+      "He may be awarded a belt of rank. Before the morning is out, it is stripped from him three times."
     ]
   },
   "000010": {
     "number": 7,
     "name": "师",
+    "name_en": "The Army",
     "judgment": "贞，丈人吉，无咎。",
+    "judgment_en": "Uprightness. With a seasoned leader, good fortune. No harm.",
     "lines": [
       "师出以律，否臧凶。",
       "在师中，吉无咎，王三锡命。",
@@ -96,12 +174,22 @@
       "师左次，无咎。",
       "田有禽，利执言，无咎。长子帅师，弟子舆尸，贞凶。",
       "大君有命，开国承家，小人勿用。"
+    ],
+    "lines_en": [
+      "The army sets out under discipline. Without it, misfortune.",
+      "At the center of the army. Good fortune. No harm. Three times the king confers his command.",
+      "The army may cart corpses back. Misfortune.",
+      "The army pulls back and makes camp. No harm.",
+      "There is game in the field. It is favorable to seize it. No harm. The eldest son leads the army; the younger son carts corpses. The divination is ominous.",
+      "The great ruler gives his mandate: found states, establish houses. Do not employ petty people."
     ]
   },
   "010000": {
     "number": 8,
     "name": "比",
+    "name_en": "Holding Together",
     "judgment": "吉。原筮，元永贞，无咎。不宁方来，后夫凶。",
+    "judgment_en": "Good fortune. Divine once more: auspicious from first to last. No harm. Those who were not at peace now come. Those who come late meet misfortune.",
     "lines": [
       "有孚比之，无咎。有孚盈缶，终来有他，吉。",
       "比之自内，贞吉。",
@@ -109,12 +197,22 @@
       "外比之，贞吉。",
       "显比，王用三驱，失前禽，邑人不诫，吉。",
       "比之无首，凶。"
+    ],
+    "lines_en": [
+      "With sincerity, hold together with them. No blame. Sincerity fills the earthen jar. Even if something unexpected comes in the end, good fortune.",
+      "Holding together from within. The divination is auspicious.",
+      "Holding together with the wrong people.",
+      "Those outside hold together with him. The divination is auspicious.",
+      "Holding together made manifest. The king drives the hunt from three sides and lets the game in front escape. The townspeople are not alarmed. Good fortune.",
+      "Holding together without taking the lead. Misfortune."
     ]
   },
   "110111": {
     "number": 9,
     "name": "小畜",
+    "name_en": "Small Taming",
     "judgment": "亨。密云不雨，自我西郊。",
+    "judgment_en": "Success. Dense clouds, no rain, from our western outskirts.",
     "lines": [
       "复自道，何其咎？吉。",
       "牵复，吉。",
@@ -122,12 +220,22 @@
       "有孚，血去惕出，无咎。",
       "有孚挛如，富以其邻。",
       "既雨既处，尚德载，妇贞厉。月几望，君子征凶。"
+    ],
+    "lines_en": [
+      "Returning to one’s own way. What blame could there be? Good fortune.",
+      "Drawn back to the way. Good fortune.",
+      "The wheel comes off the cart. Husband and wife glare at each other.",
+      "There is sincerity. Worry goes, fear departs. No harm.",
+      "Sincerity binds people together. One grows rich along with one’s neighbors.",
+      "The rain has come and has stopped. Virtue is piled high. For the wife, the divination shows danger. The moon is nearly full. If the noble one sets out, misfortune."
     ]
   },
   "111011": {
     "number": 10,
     "name": "履",
+    "name_en": "Treading",
     "judgment": "履虎尾，不咥人，亨。",
+    "judgment_en": "Treading on the tiger’s tail. It does not bite. Success.",
     "lines": [
       "素履，往无咎。",
       "履道坦坦，幽人贞吉。",
@@ -135,12 +243,22 @@
       "履虎尾，愬愬，终吉。",
       "夬履，贞厉。",
       "视履考祥，其旋元吉。"
+    ],
+    "lines_en": [
+      "Treading plainly. Going on brings no harm.",
+      "The road is level and broad. For the quiet person, holding steadfast brings good fortune.",
+      "The one-eyed thinks he can see; the lame thinks he can walk. He treads on the tiger’s tail and it bites. Misfortune. A warrior acts for a great ruler.",
+      "Treading on the tiger’s tail with fear and caution. Good fortune in the end.",
+      "Treading resolutely. Hold steadfast to guard against danger.",
+      "Look back over the steps taken and weigh the outcome. Supreme good fortune."
     ]
   },
   "000111": {
     "number": 11,
     "name": "泰",
+    "name_en": "Peace",
     "judgment": "小往大来，吉亨。",
+    "judgment_en": "The small departs, the great arrives. Good fortune. Success.",
     "lines": [
       "拔茅茹，以其汇，征吉。",
       "包荒，用冯河，不遐遗，朋亡，得尚于中行。",
@@ -148,12 +266,22 @@
       "翩翩，不富以其邻，不戒以孚。",
       "帝乙归妹，以祉元吉。",
       "城复于隍，勿用师。自邑告命，贞吝。"
+    ],
+    "lines_en": [
+      "Pulling up grass, the roots come up joined together. Setting out brings good fortune.",
+      "Embracing the wasteland, fording the river on foot, not leaving behind those far away. No factions. One is able to assist the ruler who walks the middle way.",
+      "No plain without a slope, no going without a return. Holding steadfast through hardship, no harm. Do not worry about being trusted. There is blessing in what one eats.",
+      "Fluttering down. Not rich, and together with the neighbors, sincere without being warned.",
+      "Emperor Yi gives his daughter in marriage. This brings blessing and supreme good fortune.",
+      "The city wall falls back into the moat. Do not use the army. From the town comes the order. The divination is unfavorable."
     ]
   },
   "111000": {
     "number": 12,
     "name": "否",
+    "name_en": "Standstill",
     "judgment": "否之匪人，不利君子贞，大往小来。",
+    "judgment_en": "Obstruction by the wrong people. It is not favorable for the noble one to hold steadfast. The great departs, the small arrives.",
     "lines": [
       "拔茅茹，以其汇，贞吉亨。",
       "包承，小人吉，大人否亨。",
@@ -161,12 +289,22 @@
       "有命无咎，畴离祉。",
       "休否，大人吉。其亡其亡，系于苞桑。",
       "倾否，先否后喜。"
+    ],
+    "lines_en": [
+      "Pulling up grass, the roots come up joined together. The divination is auspicious. Success.",
+      "Embraced and compliant: good fortune for the petty person. The great person refuses this, and has success.",
+      "Embraced in wrongdoing. Shame.",
+      "There is a mandate. No harm. Those of like kind share the blessing.",
+      "Bringing the obstruction to rest. Good fortune for the great person. “It may perish, it may perish”: so it is tied fast to a clump of mulberry.",
+      "The obstruction is overturned. First obstruction, then joy."
     ]
   },
   "111101": {
     "number": 13,
     "name": "同人",
+    "name_en": "Fellowship",
     "judgment": "同人于野，亨。利涉大川，利君子贞。",
+    "judgment_en": "Fellowship with others in the open country. Success. It is favorable to cross the great river. It is favorable for the noble one to hold steadfast.",
     "lines": [
       "同人于门，无咎。",
       "同人于宗，吝。",
@@ -174,12 +312,22 @@
       "乘其墉，弗克攻，吉。",
       "同人，先号啕而后笑。大师克相遇。",
       "同人于郊，无悔。"
+    ],
+    "lines_en": [
+      "Fellowship at the gate. No harm.",
+      "Fellowship within the clan. Regrettable.",
+      "Troops hidden in the thicket. He climbs the high hill. For three years he does not rise.",
+      "He mounts the city wall but does not attack. Good fortune.",
+      "Fellowship with others. First wailing, then laughter. The great armies prevail and meet.",
+      "Fellowship in the outskirts. No regret."
     ]
   },
   "101111": {
     "number": 14,
     "name": "大有",
+    "name_en": "Great Possession",
     "judgment": "元亨。",
+    "judgment_en": "Supreme success.",
     "lines": [
       "无交害，匪咎，艰则无咎。",
       "大车以载，有攸往，无咎。",
@@ -187,12 +335,22 @@
       "匪其彭，无咎。",
       "厥孚交如，威如，吉。",
       "自天佑之，吉无不利。"
+    ],
+    "lines_en": [
+      "No dealings with what harms, and no harm comes. Mindful of hardship, no harm.",
+      "A great wagon, loaded. There is somewhere to go. No harm.",
+      "The duke enjoys the favor of the Son of Heaven. A petty person could not.",
+      "Not letting abundance swell. No harm.",
+      "His sincerity reaches others, and his dignity shows. Good fortune.",
+      "Heaven protects him. Good fortune. Nothing is unfavorable."
     ]
   },
   "000100": {
     "number": 15,
     "name": "谦",
+    "name_en": "Modesty",
     "judgment": "亨，君子有终。",
+    "judgment_en": "Success. The noble one carries it through to the end.",
     "lines": [
       "谦谦君子，用涉大川，吉。",
       "鸣谦，贞吉。",
@@ -200,12 +358,22 @@
       "无不利，撝谦。",
       "不富以其邻，利用侵伐，无不利。",
       "鸣谦，利用行师，征邑国。"
+    ],
+    "lines_en": [
+      "Humble upon humble, the noble one. With this one may cross the great river. Good fortune.",
+      "Humility that is heard of. The divination is auspicious.",
+      "Hardworking and humble, the noble one achieves in the end. Good fortune.",
+      "Nothing is unfavorable. Let humility show in all one does.",
+      "Not rich, on account of the neighbor. It is favorable to attack. Nothing is unfavorable.",
+      "Humility that is heard of. It is favorable to send out the army and march on towns and states."
     ]
   },
   "001000": {
     "number": 16,
     "name": "豫",
+    "name_en": "Enthusiasm",
     "judgment": "利建侯行师。",
+    "judgment_en": "It is favorable for the lords to send out the army.",
     "lines": [
       "鸣豫，凶。",
       "介于石，不终日，贞吉。",
@@ -213,12 +381,22 @@
       "由豫，大有得。勿疑，朋盍簪。",
       "贞疾，恒不死。",
       "冥豫，成有渝，无咎。"
+    ],
+    "lines_en": [
+      "Delight that sounds itself abroad. Misfortune.",
+      "Firm as a rock, not waiting out the day. Holding steadfast brings good fortune.",
+      "Looking upward to please, in search of delight: regret. Slow to repent, more regret.",
+      "The source of delight. Great gains. Do not doubt. Friends gather like hair on a pin.",
+      "Hold steadfast to guard against illness. Lasting, he does not die.",
+      "Delight in the dark. Success may yet come of it. No harm."
     ]
   },
   "011001": {
     "number": 17,
     "name": "随",
+    "name_en": "Following",
     "judgment": "元亨利贞，无咎。",
+    "judgment_en": "Supreme success. The divination is favorable. No harm.",
     "lines": [
       "官有渝，贞吉。出门交有功。",
       "系小子，失丈夫。",
@@ -226,12 +404,22 @@
       "随有获，贞凶。有孚在道，以明，何咎？",
       "孚于嘉，吉。",
       "拘系之，乃从维之。王用亨于西山。"
+    ],
+    "lines_en": [
+      "The office changes. The divination is auspicious. Going out the gate to mix with others brings achievement.",
+      "Clinging to the boy, one loses the grown man.",
+      "Clinging to the grown man, one loses the boy. In following, one gets what one seeks. It is favorable to stay settled and hold steadfast.",
+      "Following brings gain. The divination is ominous. With sincerity, keeping to the way in clear sight, what harm could there be?",
+      "Sincere toward the good. Good fortune.",
+      "He is seized and bound, and then follows; he is tied fast. The king makes offering on the Western Mountain."
     ]
   },
   "100110": {
     "number": 18,
     "name": "蛊",
+    "name_en": "Work on What Has Been Spoiled",
     "judgment": "元亨，利涉大川。先甲三日，后甲三日。",
+    "judgment_en": "Supreme success. It is favorable to cross the great river. Three days before the turning point, three days after the turning point.",
     "lines": [
       "干父之蛊，有子，考无咎，厉终吉。",
       "干母之蛊，不可贞。",
@@ -239,12 +427,22 @@
       "裕父之蛊，往见吝。",
       "干父之蛊，用誉。",
       "不事王侯，高尚其事。"
+    ],
+    "lines_en": [
+      "Setting right what the father has spoiled. With such a son, the father comes to no harm. Danger, but good fortune in the end.",
+      "Setting right what the mother has spoiled. Do not force it; hold steadfast and wait.",
+      "Setting right what the father has spoiled. A little regret. No great harm.",
+      "Indulging what the father has spoiled. Going on this way meets with trouble.",
+      "Setting right what the father has spoiled. This wins praise.",
+      "He does not serve kings and lords. He holds his own pursuits higher."
     ]
   },
   "000011": {
     "number": 19,
     "name": "临",
+    "name_en": "Approach",
     "judgment": "元亨利贞。至于八月有凶。",
+    "judgment_en": "Supreme success. The divination is favorable. When the eighth month comes, there is misfortune.",
     "lines": [
       "咸临，贞吉。",
       "咸临，吉无不利。",
@@ -252,12 +450,22 @@
       "至临，无咎。",
       "知临，大君之宜，吉。",
       "敦临，吉无咎。"
+    ],
+    "lines_en": [
+      "Overseeing by moving the people’s hearts. The divination is auspicious.",
+      "Overseeing by moving the people’s hearts. Good fortune. Nothing is unfavorable.",
+      "Overseeing with sweet words. Nothing is favorable. Once one is troubled by it, no harm.",
+      "Overseeing at close hand. No harm.",
+      "Overseeing with wisdom. This befits a great ruler. Good fortune.",
+      "Overseeing with generosity. Good fortune. No harm."
     ]
   },
   "110000": {
     "number": 20,
     "name": "观",
+    "name_en": "Contemplation",
     "judgment": "盥而不荐，有孚颙若。",
+    "judgment_en": "The hands are washed but the offering not yet made. They look up to him, full of sincerity.",
     "lines": [
       "童观，小人无咎，君子吝。",
       "窥观，利女贞。",
@@ -265,12 +473,22 @@
       "观国之光，利用宾于王。",
       "观我生，君子无咎。",
       "观其生，君子无咎。"
+    ],
+    "lines_en": [
+      "Looking as a child looks. For a common person, no harm. For the noble one, a fault.",
+      "Peering through the door. The divination is favorable for a woman.",
+      "Looking at my own life, to decide whether to advance or withdraw.",
+      "He views the glory of the realm. It is favorable to receive him as a guest of the king.",
+      "Looking at my own life. The noble one is without blame.",
+      "His life is looked upon. The noble one comes to no harm."
     ]
   },
   "101001": {
     "number": 21,
     "name": "噬嗑",
+    "name_en": "Biting Through",
     "judgment": "亨。利用狱。",
+    "judgment_en": "Success. It is favorable to take the matter to law.",
     "lines": [
       "屦校灭趾，无咎。",
       "噬肤灭鼻，无咎。",
@@ -278,12 +496,22 @@
       "噬干胏，得金矢，利艰贞，吉。",
       "噬干肉，得黄金，贞厉，无咎。",
       "何校灭耳，凶。"
+    ],
+    "lines_en": [
+      "Feet in the stocks, the toes are hurt. No harm.",
+      "Biting into tender meat, the nose is hurt. No harm.",
+      "Biting into dried meat and meeting poison. A little trouble. No harm.",
+      "Biting into dried meat on the bone, one finds a metal arrowhead. It is favorable to divine about hard matters. Good fortune.",
+      "Biting into dried meat, one finds yellow metal. The divination shows danger. No harm.",
+      "Wearing the cangue, the ears are hurt. Misfortune."
     ]
   },
   "100101": {
     "number": 22,
     "name": "贲",
+    "name_en": "Grace",
     "judgment": "亨。小利有攸往。",
+    "judgment_en": "Success. There is a small advantage in having somewhere to go.",
     "lines": [
       "贲其趾，舍车而徒。",
       "贲其须。",
@@ -291,12 +519,22 @@
       "贲如皤如，白马翰如，匪寇婚媾。",
       "贲于丘园，束帛戋戋，吝，终吉。",
       "白贲，无咎。"
+    ],
+    "lines_en": [
+      "He adorns his feet, leaves the carriage, and walks.",
+      "He adorns his beard.",
+      "Adorned and glistening. The divination is auspicious for the long term.",
+      "Adorned in pure white, on a white horse that flies along. Not a robber: he comes for a bride.",
+      "Adorning the hills and gardens. The roll of silk is meager. It looks poor, but good fortune in the end.",
+      "Plain white adornment. No harm."
     ]
   },
   "100000": {
     "number": 23,
     "name": "剥",
+    "name_en": "Splitting Apart",
     "judgment": "不利有攸往。",
+    "judgment_en": "It is not favorable to have somewhere to go.",
     "lines": [
       "剥床以足，蔑贞凶。",
       "剥床以辨，蔑贞凶。",
@@ -304,12 +542,22 @@
       "剥床以肤，凶。",
       "贯鱼，以宫人宠，无不利。",
       "硕果不食，君子得舆，小人剥庐。"
+    ],
+    "lines_en": [
+      "The bed is stripped at its feet. No need to divine: it is ominous.",
+      "The bed is stripped at the top of its legs. No need to divine: it is ominous.",
+      "It is stripped away. No harm.",
+      "The bed is stripped down to the skin. Misfortune.",
+      "Like fish on a line, the palace women are favored in turn. Nothing is unfavorable.",
+      "The great fruit is not eaten. The noble one gets a carriage. The petty person’s hut is stripped away."
     ]
   },
   "000001": {
     "number": 24,
     "name": "复",
+    "name_en": "Return",
     "judgment": "亨。出入无疾，朋来无咎。反复其道，七日来复，利有攸往。",
+    "judgment_en": "Success. Going out and coming in without illness. Friends come; no harm. Turning back along the way, in seven days comes the return. It is favorable to have somewhere to go.",
     "lines": [
       "不远复，无祗悔，元吉。",
       "休复，吉。",
@@ -317,12 +565,22 @@
       "中行独复。",
       "敦复，无悔。",
       "迷复，凶，有灾眚。用行师，终有大败，以其国君凶，至于十年不克征。"
+    ],
+    "lines_en": [
+      "Returning from not far away. No cause for regret. Supreme good fortune.",
+      "A fine return. Good fortune.",
+      "Returning with a frown. Danger, but no harm.",
+      "Midway, he returns alone.",
+      "An earnest return. No regret.",
+      "Returning gone astray. Misfortune. There is disaster and calamity. If armies are sent out, there is a great defeat in the end, with misfortune for the ruler of the state. For ten years there is no victory."
     ]
   },
   "111001": {
     "number": 25,
     "name": "无妄",
+    "name_en": "Innocence",
     "judgment": "元亨利贞。其匪正有眚，不利有攸往。",
+    "judgment_en": "Supreme success. The divination is favorable. One who is not upright meets calamity. It is not favorable to have somewhere to go.",
     "lines": [
       "无妄，往吉。",
       "不耕获，不菑畬，则利有攸往。",
@@ -330,12 +588,22 @@
       "可贞，无咎。",
       "无妄之疾，勿药有喜。",
       "无妄，行有眚，无攸利。"
+    ],
+    "lines_en": [
+      "Without falseness. Going brings good fortune.",
+      "Not plowing for the sake of the harvest, not clearing for the sake of the field: then it is favorable to have somewhere to go.",
+      "Disaster without fault. Someone tethers an ox. The passerby’s gain is the townsman’s disaster.",
+      "One can hold steadfast. No harm.",
+      "Illness without fault. No medicine, and there is joy.",
+      "Without falseness. Yet to act brings calamity. Nothing is favorable."
     ]
   },
   "100111": {
     "number": 26,
     "name": "大畜",
+    "name_en": "Great Taming",
     "judgment": "利贞，不家食吉，利涉大川。",
+    "judgment_en": "The divination is favorable. Not eating at home brings good fortune. It is favorable to cross the great river.",
     "lines": [
       "有厉，利已。",
       "舆说輹。",
@@ -343,12 +611,22 @@
       "童牛之牿，元吉。",
       "豮豕之牙，吉。",
       "何天之衢，亨。"
+    ],
+    "lines_en": [
+      "There is danger. It is favorable to stop.",
+      "The wheel comes off the cart.",
+      "Good horses give chase. It is favorable to divine about hard matters. Practice chariot driving and defense each day. It is favorable to have somewhere to go.",
+      "The young ox grows its horns. Supreme good fortune.",
+      "The boar’s tusks are drawn. Good fortune.",
+      "Under the protection of heaven. Success."
     ]
   },
   "100001": {
     "number": 27,
     "name": "颐",
+    "name_en": "Nourishment",
     "judgment": "贞吉。观颐，自求口实。",
+    "judgment_en": "Holding steadfast brings good fortune. Observe how nourishment is given, and how one seeks to fill one’s own mouth.",
     "lines": [
       "舍尔灵龟，观我朵颐，凶。",
       "颠颐，拂经，于丘颐，征凶。",
@@ -356,12 +634,22 @@
       "颠颐吉，虎视眈眈，其欲逐逐，无咎。",
       "拂经，居贞吉，不可涉大川。",
       "由颐，厉吉，利涉大川。"
+    ],
+    "lines_en": [
+      "You put aside your sacred tortoise and watch me chewing, cheeks full. Misfortune.",
+      "The mouth already full, yet going against the norm to seek nourishment on the hill. Setting out brings misfortune.",
+      "Going against the way of nourishment. The divination is ominous. For ten years, do not act. Nothing is favorable.",
+      "Turning downward for nourishment. Good fortune. Glaring like a tiger, with craving upon craving. No harm.",
+      "Going against the norm. Staying settled and holding steadfast brings good fortune. One cannot cross the great river.",
+      "The source of nourishment. Aware of danger: good fortune. It is favorable to cross the great river."
     ]
   },
   "011110": {
     "number": 28,
     "name": "大过",
+    "name_en": "Great Exceeding",
     "judgment": "栋桡，利有攸往，亨。",
+    "judgment_en": "The ridgepole sags. It is favorable to have somewhere to go. Success.",
     "lines": [
       "藉用白茅，无咎。",
       "枯杨生稊，老夫得其女妻，无不利。",
@@ -369,12 +657,22 @@
       "栋隆，吉；有它吝。",
       "枯杨生华，老妇得其士夫，无咎无誉。",
       "过涉灭顶，凶，无咎。"
+    ],
+    "lines_en": [
+      "White rushes laid beneath as a mat. No harm.",
+      "A withered poplar puts out new shoots. An old man takes a young wife. Nothing is unfavorable.",
+      "The ridgepole sags. Misfortune.",
+      "The ridgepole arches upward. Good fortune. If something else happens, trouble.",
+      "A withered poplar puts out flowers. An old woman takes a young husband. No harm, no praise.",
+      "Wading too far, the water closes over his head. Misfortune. No blame."
     ]
   },
   "010010": {
     "number": 29,
     "name": "坎",
+    "name_en": "The Abysmal (Water)",
     "judgment": "习坎，有孚，维心亨，行有尚。",
+    "judgment_en": "There is sincerity. It wins hearts. Success. Going forward finds support.",
     "lines": [
       "习坎，入于坎窞，凶。",
       "坎有险，求小得。",
@@ -382,12 +680,22 @@
       "樽酒簋贰，用缶，纳约自牖，终无咎。",
       "坎不盈，祗既平，无咎。",
       "系用徽纆，寘于丛棘，三岁不得，凶。"
+    ],
+    "lines_en": [
+      "Pit within pit. He falls into the depths of the pit. Misfortune.",
+      "The pit holds danger. Seek only small gains.",
+      "Pit after pit, coming and going. Danger, steep and deep. He falls into the depths of the pit. Do not act.",
+      "A jug of wine, a basket of food, in earthenware, passed in through the window. No harm in the end.",
+      "The pit is not yet full. The mound has been leveled. No harm.",
+      "Bound with ropes and set among thorn bushes. For three years he cannot get free. Misfortune."
     ]
   },
   "101101": {
     "number": 30,
     "name": "离",
+    "name_en": "The Clinging (Fire)",
     "judgment": "利贞，亨。畜牝牛，吉。",
+    "judgment_en": "It is favorable to hold steadfast. Success. Raising cows brings good fortune.",
     "lines": [
       "履错然，敬之无咎。",
       "黄离，元吉。",
@@ -395,12 +703,22 @@
       "突如其来如，焚如，死如，弃如。",
       "出涕沱若，戚嗟若，吉。",
       "王用出征，有嘉折首，获匪其丑，无咎。"
+    ],
+    "lines_en": [
+      "The steps are confused. Be careful. No blame.",
+      "Clothed in yellow. Supreme good fortune.",
+      "The light of the setting sun. If one does not beat the pot and sing, there is only the sighing of old age. Misfortune.",
+      "It comes all of a sudden. It blazes. It dies. It is cast away.",
+      "Tears in streams, sorrow and sighing. Good fortune.",
+      "The king goes out on campaign. He wins honor, cuts down the chief, and takes his followers captive. No harm."
     ]
   },
   "011100": {
     "number": 31,
     "name": "咸",
+    "name_en": "Influence",
     "judgment": "亨，利贞，取女吉。",
+    "judgment_en": "Success. It is favorable to hold steadfast. Taking a wife brings good fortune.",
     "lines": [
       "咸其拇。",
       "咸其腓，凶，居吉。",
@@ -408,12 +726,22 @@
       "贞吉悔亡，憧憧往来，朋从尔思。",
       "咸其脢，无悔。",
       "咸其辅颊舌。"
+    ],
+    "lines_en": [
+      "Feeling in the big toe.",
+      "Feeling in the calf. Misfortune. Staying put brings good fortune.",
+      "Feeling in the thigh. He insists on following others. Going on brings a fault.",
+      "The divination is auspicious. Regret vanishes. People come and go without rest. Friends follow your thoughts.",
+      "Feeling in the back. No regret.",
+      "Feeling in the jaws, cheeks, and tongue."
     ]
   },
   "001110": {
     "number": 32,
     "name": "恒",
+    "name_en": "Duration",
     "judgment": "亨，无咎，利贞，利有攸往。",
+    "judgment_en": "Success. No harm. It is favorable to hold steadfast. It is favorable to have somewhere to go.",
     "lines": [
       "浚恒，贞凶，无攸利。",
       "悔亡。",
@@ -421,12 +749,22 @@
       "田无禽。",
       "恒其德，贞，妇人吉，夫子凶。",
       "振恒，凶。"
+    ],
+    "lines_en": [
+      "Seeking constancy too deeply. Hold steadfast to guard against misfortune. Nothing is favorable.",
+      "Regret vanishes.",
+      "Not keeping his virtue constant, he may meet with disgrace. Hold steadfast to guard against regret.",
+      "In the field there is no game.",
+      "Keeping his virtue constant. Hold steadfast. Good fortune for a wife; misfortune for a husband.",
+      "Constancy shaken. Misfortune."
     ]
   },
   "111100": {
     "number": 33,
     "name": "遁",
+    "name_en": "Retreat",
     "judgment": "亨，小利贞。",
+    "judgment_en": "Success. For the small, it is favorable to hold steadfast.",
     "lines": [
       "遁尾，厉，勿用有攸往。",
       "执之用黄牛之革，莫之胜说。",
@@ -434,12 +772,22 @@
       "好遁，君子吉，小人否。",
       "嘉遁，贞吉。",
       "肥遁，无不利。"
+    ],
+    "lines_en": [
+      "At the tail of the retreat. Danger. Do not set out anywhere.",
+      "He holds to it as if bound with yellow oxhide. No one can talk him out of it.",
+      "A retreat held back. There is illness and danger. Keeping servants and concubines brings good fortune.",
+      "Glad to retreat. Good fortune for the noble one. Not for the petty person.",
+      "An admirable retreat. The divination is auspicious.",
+      "A retreat far away. Nothing is unfavorable."
     ]
   },
   "001111": {
     "number": 34,
     "name": "大壮",
+    "name_en": "Great Power",
     "judgment": "利贞。",
+    "judgment_en": "It is favorable to hold steadfast.",
     "lines": [
       "壮于趾，征凶，有孚。",
       "贞吉。",
@@ -447,12 +795,22 @@
       "贞吉悔亡，藩决不羸，壮于大舆之輹。",
       "丧羊于易，无悔。",
       "羝羊触藩，不能退，不能遂，无攸利，艰则吉。"
+    ],
+    "lines_en": [
+      "Strength in the toes. Setting out brings misfortune, even with sincerity.",
+      "The divination is auspicious.",
+      "The petty person uses strength; the noble one uses a net. The divination shows danger. A ram butts the hedge and its horns are caught.",
+      "The divination is auspicious. Regret vanishes. The hedge breaks open and no longer holds. Strength like the axle of a great wagon.",
+      "The ram loses its strength in the field. No regret.",
+      "A ram butts the hedge. It cannot go back, it cannot go on. Nothing is favorable. Endure the hardship, and there is good fortune."
     ]
   },
   "101000": {
     "number": 35,
     "name": "晋",
+    "name_en": "Progress",
     "judgment": "康侯用锡马蕃庶，昼日三接。",
+    "judgment_en": "Marquis Kang is granted horses in great number and is received three times in a single day.",
     "lines": [
       "晋如摧如，贞吉。罔孚，裕无咎。",
       "晋如愁如，贞吉。受兹介福，于其王母。",
@@ -460,12 +818,22 @@
       "晋如鼫鼠，贞厉。",
       "悔亡，失得勿恤，往吉，无不利。",
       "晋其角，维用伐邑，厉吉无咎，贞吝。"
+    ],
+    "lines_en": [
+      "Advancing, and pushed back. Holding steadfast brings good fortune. Not yet trusted: stay generous. No blame.",
+      "Advancing, in sorrow. Holding steadfast brings good fortune. Great blessing is received from one’s grandmother.",
+      "All trust him. Regret vanishes.",
+      "Advancing like a greedy rat. The divination shows danger.",
+      "Regret vanishes. Do not worry over loss or gain. Going brings good fortune. Nothing is unfavorable.",
+      "Advancing with the horns. Use this only to attack a town. Danger, good fortune, no blame: the divination is hard to read."
     ]
   },
   "000101": {
     "number": 36,
     "name": "明夷",
+    "name_en": "Darkening of the Light",
     "judgment": "利艰贞。",
+    "judgment_en": "It is favorable to hold steadfast through hardship.",
     "lines": [
       "明夷于飞，垂其翼。君子于行，三日不食，有攸往，主人有言。",
       "明夷，夷于左股，用拯马壮，吉。",
@@ -473,12 +841,22 @@
       "入于左腹，获明夷之心，于出门庭。",
       "箕子之明夷，利贞。",
       "不明晦，初登于天，后入于地。"
+    ],
+    "lines_en": [
+      "The light is hidden. In flight, the wings droop. The noble one on the road goes three days without eating. He has somewhere to go, and his host has words for him.",
+      "The light is hidden. Wounded in the left thigh. A strong horse comes to the rescue. Good fortune.",
+      "The light is hidden. On the hunt in the south, the great chief is taken. Do not be hasty.",
+      "Entering the left side of the belly, he learns the heart of the darkness, and goes out through gate and courtyard.",
+      "The darkness of Prince Ji. It is favorable to hold steadfast.",
+      "No light, only darkness. First he rises to heaven; then he sinks into the earth."
     ]
   },
   "110101": {
     "number": 37,
     "name": "家人",
+    "name_en": "The Family",
     "judgment": "利女贞。",
+    "judgment_en": "It is favorable for a woman to hold steadfast.",
     "lines": [
       "闲有家，悔亡。",
       "无攸遂，在中馈，贞吉。",
@@ -486,12 +864,22 @@
       "富家，大吉。",
       "王假有家，勿恤，吉。",
       "有孚威如，终吉。"
+    ],
+    "lines_en": [
+      "The household is guarded. Regret vanishes.",
+      "She pursues nothing of her own. She sees to the food within. The divination is auspicious.",
+      "The family is ruled sternly. There is regret and danger, but good fortune. Wife and children laughing and playing: trouble in the end.",
+      "The household is enriched. Great good fortune.",
+      "The king extends the way of the household to all. Do not worry. Good fortune.",
+      "With sincerity and dignity, good fortune in the end."
     ]
   },
   "101011": {
     "number": 38,
     "name": "睽",
+    "name_en": "Opposition",
     "judgment": "小事吉。",
+    "judgment_en": "Handling matters with care brings good fortune.",
     "lines": [
       "悔亡，丧马勿逐，自复；见恶人无咎。",
       "遇主于巷，无咎。",
@@ -499,12 +887,22 @@
       "睽孤，遇元夫，交孚，厉无咎。",
       "悔亡，厥宗噬肤，往何咎？",
       "睽孤，见豕负涂，载鬼一车，先张之弧，后说之弧，匪寇婚媾，往遇雨则吉。"
+    ],
+    "lines_en": [
+      "Regret vanishes. The horse is lost: do not chase it; it comes back by itself. Meeting a bad man: no harm.",
+      "Meeting one’s master in an alley. No harm.",
+      "The cart is dragged, the ox strains. The driver’s forehead is branded and his nose cut off. No good beginning, but a good end.",
+      "Alone and estranged, he meets a good man. They deal with each other in sincerity. Danger, but no harm.",
+      "Regret vanishes. His kinsman bites through the skin. Going on, what harm could there be?",
+      "Alone and estranged, he sees a pig covered in mud and a cart full of ghosts. First he draws his bow, then he lowers it. Not robbers: they come for a bride. Going on, meeting rain brings good fortune."
     ]
   },
   "010100": {
     "number": 39,
     "name": "蹇",
+    "name_en": "Obstruction",
     "judgment": "利西南，不利东北；利见大人，贞吉。",
+    "judgment_en": "The southwest is favorable; the northeast is not. It is favorable to see the great person. The divination is auspicious.",
     "lines": [
       "往蹇，来誉。",
       "王臣蹇蹇，匪躬之故。",
@@ -512,12 +910,22 @@
       "往蹇来连。",
       "大蹇朋来。",
       "往蹇来硕，吉；利见大人。"
+    ],
+    "lines_en": [
+      "Going meets with hardship. Coming back brings praise.",
+      "The king’s minister meets hardship upon hardship. It is not for his own sake.",
+      "Going meets with hardship. He comes back.",
+      "Going meets with hardship. He comes back and joins with others.",
+      "In great hardship, friends come.",
+      "Going meets with hardship. Coming back brings great things. Good fortune. It is favorable to see the great person."
     ]
   },
   "001010": {
     "number": 40,
     "name": "解",
+    "name_en": "Deliverance",
     "judgment": "利西南，无所往，其来复吉。有攸往，夙吉。",
+    "judgment_en": "The southwest is favorable. With nowhere to go, coming back brings good fortune. With somewhere to go, going early brings good fortune.",
     "lines": [
       "无咎。",
       "田获三狐，得黄矢，贞吉。",
@@ -525,12 +933,22 @@
       "解而拇，朋至斯孚。",
       "君子维有解，吉；有孚于小人。",
       "公用射隼于高墉之上，获之，无不利。"
+    ],
+    "lines_en": [
+      "No harm.",
+      "Three foxes taken in the field, and a yellow arrow gained. The divination is auspicious.",
+      "Carrying a load while riding in a carriage. This invites robbers to come. The divination is unfavorable.",
+      "Free your big toe. Then friends come, and with them trust.",
+      "The noble one’s bonds are loosed. Good fortune. He shows sincerity even to petty people.",
+      "The duke shoots at a hawk on top of a high wall and takes it. Nothing is unfavorable."
     ]
   },
   "100011": {
     "number": 41,
     "name": "损",
+    "name_en": "Decrease",
     "judgment": "有孚，元吉，无咎，可贞，利有攸往。曷之用？二簋可用享。",
+    "judgment_en": "There is sincerity. Supreme good fortune. No harm. The divination is favorable. It is favorable to have somewhere to go. What are two baskets good for? They may be used for the offering.",
     "lines": [
       "已事遄往，无咎，酌损之。",
       "利贞，征凶，弗损益之。",
@@ -538,12 +956,22 @@
       "损其疾，使遄有喜，无咎。",
       "或益之十朋之龟，弗克违，元吉。",
       "弗损益之，无咎，贞吉，利有攸往，得臣无家。"
+    ],
+    "lines_en": [
+      "The task done, go quickly. No harm. Weigh how much to give up.",
+      "The divination is favorable. Setting out brings misfortune. Without lessening oneself, one adds to another.",
+      "Three walk together, and one is lost. One walks alone, and finds a companion.",
+      "Lessening one’s ailment brings joy quickly. No harm.",
+      "Someone adds to him a tortoise worth ten strings of cowries. It cannot be refused. Supreme good fortune.",
+      "Without lessening oneself, one adds to others. No harm. The divination is auspicious. It is favorable to have somewhere to go. One gains subjects beyond one’s own house."
     ]
   },
   "110001": {
     "number": 42,
     "name": "益",
+    "name_en": "Increase",
     "judgment": "利有攸往，利涉大川。",
+    "judgment_en": "It is favorable to have somewhere to go. It is favorable to cross the great river.",
     "lines": [
       "利用为大作，元吉，无咎。",
       "或益之十朋之龟，弗克违，永贞吉。王用享于帝，吉。",
@@ -551,12 +979,22 @@
       "中行，告公从，利用为依迁国。",
       "有孚惠心，勿问元吉。有孚惠我德。",
       "莫益之，或击之，立心勿恒，凶。"
+    ],
+    "lines_en": [
+      "It is favorable to undertake great works. Supreme good fortune. No harm.",
+      "Someone adds to him a tortoise worth ten strings of cowries. It cannot be refused. Holding steadfast forever brings good fortune. The king uses it in offering to the ancestral rulers. Good fortune.",
+      "What is gained is used for unfortunate affairs. No harm. With sincerity, walking the middle way, report to the duke with a jade tablet in hand.",
+      "Walking the middle way, he reports to the duke and is followed. It is favorable to be relied on in moving the capital.",
+      "With sincerity and a kind heart. Do not ask: supreme good fortune. With sincerity, they value my virtue.",
+      "No one adds to him. Someone strikes him. His heart is not kept constant. Misfortune."
     ]
   },
   "011111": {
     "number": 43,
     "name": "夬",
+    "name_en": "Breakthrough",
     "judgment": "扬于王庭，孚号有厉，告自邑，不利即戎，利有攸往。",
+    "judgment_en": "It is proclaimed in the king’s court. The call is sincere, and there is danger. Word comes from the town. It is not favorable to take up arms. It is favorable to have somewhere to go.",
     "lines": [
       "壮于前趾，往不胜为咎。",
       "惕号，莫夜有戎，勿恤。",
@@ -564,12 +1002,22 @@
       "臀无肤，其行次且。牵羊悔亡，闻言不信。",
       "苋陆夬夬，中行无咎。",
       "无号，终有凶。"
+    ],
+    "lines_en": [
+      "Strength in the front toes. Going without the means to prevail brings harm.",
+      "A cry of alarm. Armed men in the night. Do not worry.",
+      "Strength in the cheekbones. There is misfortune. The noble one, resolute, walks alone. He meets rain and is soaked, and there is resentment. No harm.",
+      "No skin on the buttocks, and walking is halting. Leading a sheep, regret vanishes. Hearing these words, he does not believe them.",
+      "Rooting out the weeds, resolute. Walking the middle way, no harm.",
+      "No use crying out. In the end there is misfortune."
     ]
   },
   "111110": {
     "number": 44,
     "name": "姤",
+    "name_en": "Coming to Meet",
     "judgment": "女壮，勿用取女。",
+    "judgment_en": "The woman is strong. Do not take this woman as a wife.",
     "lines": [
       "系于金柅，贞吉，有攸往，见凶，羸豕孚蹢躅。",
       "包有鱼，无咎，不利宾。",
@@ -577,12 +1025,22 @@
       "包无鱼，起凶。",
       "以杞包瓜，含章，有陨自天。",
       "姤其角，吝，无咎。"
+    ],
+    "lines_en": [
+      "Tied to a metal brake. The divination is auspicious. With somewhere to go, misfortune appears. A lean pig, restless and pacing.",
+      "There is a fish in the kitchen. No harm. It is not favorable to serve it to guests.",
+      "No skin on the buttocks, and walking is halting. Danger. No great harm.",
+      "No fish in the kitchen. Stirring up a quarrel brings misfortune.",
+      "A melon wrapped in wolfberry leaves. Brilliance kept within. Something drops down from heaven.",
+      "Meeting the horns. Trouble. No harm."
     ]
   },
   "011000": {
     "number": 45,
     "name": "萃",
+    "name_en": "Gathering Together",
     "judgment": "亨。王假有庙，利见大人，亨，利贞。用大牲吉，利有攸往。",
+    "judgment_en": "Success. The king goes to the ancestral temple. It is favorable to see the great person. Success. The divination is favorable. Offering great animals brings good fortune. It is favorable to have somewhere to go.",
     "lines": [
       "有孚不终，乃乱乃萃，若号，一握为笑，勿恤，往无咎。",
       "引吉，无咎，孚乃利用禴。",
@@ -590,12 +1048,22 @@
       "大吉，无咎。",
       "萃有位，无咎。匪孚，元永贞，悔亡。",
       "赍咨涕洟，无咎。"
+    ],
+    "lines_en": [
+      "There is sincerity, but not to the end. So there is disorder, and a gathering. If he calls out, one clasp of the hand brings laughter again. Do not worry. Going brings no harm.",
+      "Drawn in. Good fortune. No harm. With sincerity, even a simple offering is favorable.",
+      "Gathering, and sighing. Nothing is favorable. Going brings no harm. A little trouble.",
+      "Great good fortune. No harm.",
+      "Gathering, with standing. No harm. Not yet trusted. Holding steadfast from first to last, regret vanishes.",
+      "Sighing and weeping. No harm."
     ]
   },
   "000110": {
     "number": 46,
     "name": "升",
+    "name_en": "Pushing Upward",
     "judgment": "元亨，用见大人，勿恤，南征吉。",
+    "judgment_en": "Supreme success. It is favorable to see the great person. Do not worry. Setting out to the south brings good fortune.",
     "lines": [
       "允升，大吉。",
       "孚乃利用禴，无咎。",
@@ -603,12 +1071,22 @@
       "王用亨于岐山，吉无咎。",
       "贞吉，升阶。",
       "冥升，利于不息之贞。"
+    ],
+    "lines_en": [
+      "Rising as is fitting. Great good fortune.",
+      "With sincerity, even a simple offering is favorable. No harm.",
+      "Rising into a town on the heights.",
+      "The king makes offering on Mount Qi. Good fortune. No harm.",
+      "The divination is auspicious. Rising step by step.",
+      "Rising in the dark. It is favorable to hold steadfast without rest."
     ]
   },
   "011010": {
     "number": 47,
     "name": "困",
+    "name_en": "Oppression",
     "judgment": "亨，贞，大人吉，无咎，有言不信。",
+    "judgment_en": "Success. Hold steadfast. Good fortune for the great person. No harm. Words are spoken but not believed.",
     "lines": [
       "臀困于株木，入于幽谷，三岁不觌。",
       "困于酒食，朱绂方来，利用享祀，征凶，无咎。",
@@ -616,12 +1094,22 @@
       "来徐徐，困于金车，吝，有终。",
       "劓刖，困于赤绂，乃徐有说，利用祭祀。",
       "困于葛藟，于臲卼，曰动悔。有悔，征吉。"
+    ],
+    "lines_en": [
+      "Sitting hemmed in on a bare stump, he enters a dark valley. For three years he sees no light.",
+      "Hemmed in amid wine and food. The one in scarlet is about to arrive. It is favorable to make offering. Setting out brings misfortune. No blame.",
+      "Hemmed in by stone, leaning on thorns. He enters his house and does not see his wife. Misfortune.",
+      "Coming slowly, hemmed in inside a metal carriage. Trouble, but there is an end.",
+      "Nose and feet cut off. Hemmed in among those in red. Slowly, joy comes. It is favorable to make offering.",
+      "Hemmed in by creeping vines, unsteady. To move brings regret: repent. Setting out brings good fortune."
     ]
   },
   "010110": {
     "number": 48,
     "name": "井",
+    "name_en": "The Well",
     "judgment": "改邑不改井，无丧无得，往来井井。汔至，亦未繘井，羸其瓶，凶。",
+    "judgment_en": "The town may be moved, but not the well. Nothing lost, nothing gained. People come and go and draw from the well. The well runs dry and silts up and no one clears it. The jug is broken. Misfortune.",
     "lines": [
       "井泥不食，旧井无禽。",
       "井谷射鲋，瓮敝漏。",
@@ -629,12 +1117,22 @@
       "井甃，无咎。",
       "井冽，寒泉食。",
       "井收勿幕，有孚元吉。"
+    ],
+    "lines_en": [
+      "The well is muddy; no one drinks from it. An old well; no birds come.",
+      "In the hollow of the well, they shoot at small fish. The jar is broken and leaks.",
+      "The well is cleaned out, but no one drinks from it. This grieves my heart. The water could be drawn. If the king is clear-sighted, all share the blessing.",
+      "The well is lined with brick. No harm.",
+      "The well is clear. Its cold spring water is drunk.",
+      "The well is finished. Do not cover it. There is sincerity. Supreme good fortune."
     ]
   },
   "011101": {
     "number": 49,
     "name": "革",
+    "name_en": "Revolution",
     "judgment": "己日乃孚，元亨利贞，悔亡。",
+    "judgment_en": "On the day for change, there is trust. Supreme success. The divination is favorable. Regret vanishes.",
     "lines": [
       "巩用黄牛之革。",
       "己日乃革之，征吉，无咎。",
@@ -642,12 +1140,22 @@
       "悔亡，有孚改命，吉。",
       "大人虎变，未占有孚。",
       "君子豹变，小人革面，征凶，居贞吉。"
+    ],
+    "lines_en": [
+      "Bound fast with yellow oxhide.",
+      "When the day for change comes, make the change. Setting out brings good fortune. No harm.",
+      "Setting out brings misfortune. The divination shows danger. The plan for change is discussed three times. Then there is trust.",
+      "Regret vanishes. With trust, the old order is changed. Good fortune.",
+      "The great person changes like a tiger. Before any divining, there is trust.",
+      "The noble one changes like a leopard. The petty person changes his face. Setting out brings misfortune. Staying settled and holding steadfast brings good fortune."
     ]
   },
   "101110": {
     "number": 50,
     "name": "鼎",
+    "name_en": "The Cauldron",
     "judgment": "元吉，亨。",
+    "judgment_en": "Supreme good fortune. Success.",
     "lines": [
       "鼎颠趾，利出否，得妾以其子，无咎。",
       "鼎有实，我仇有疾，不我能即，吉。",
@@ -655,12 +1163,22 @@
       "鼎折足，覆公餗，其形渥，凶。",
       "鼎黄耳金铉，利贞。",
       "鼎玉铉，大吉，无不利。"
+    ],
+    "lines_en": [
+      "The cauldron is turned legs up. It is favorable for clearing out what is bad. Like taking a concubine for the sake of a son. No harm.",
+      "The cauldron is full. My rival is envious and cannot understand me. Good fortune.",
+      "The cauldron’s ears are changed. Its use is blocked. The fat pheasant is not eaten. Rain falls, and regret fades. Good fortune in the end.",
+      "The cauldron’s leg breaks. The duke’s meal is spilled and the vessel is fouled. Misfortune.",
+      "The cauldron has yellow ears and a bronze carrying rod. The divination is favorable.",
+      "The cauldron has a jade carrying rod. Great good fortune. Nothing is unfavorable."
     ]
   },
   "001001": {
     "number": 51,
     "name": "震",
+    "name_en": "The Arousing (Thunder)",
     "judgment": "亨。震来虩虩，笑言哑哑。震惊百里，不丧匕鬯。",
+    "judgment_en": "Success. Thunder comes, and there is fear and trembling. Then talk and laughter. The thunder startles for a hundred li. The ladle and the sacrificial wine are not dropped.",
     "lines": [
       "震来虩虩，后笑言哑哑，吉。",
       "震来厉，亿丧贝，跻于九陵，勿逐，七日得。",
@@ -668,12 +1186,22 @@
       "震遂泥。",
       "震往来厉，亿无丧，有事。",
       "震索索，视矍矍，征凶。震不于其躬，于其邻，无咎。婚媾有言。"
+    ],
+    "lines_en": [
+      "Thunder comes, and there is fear and trembling. Afterward, talk and laughter. Good fortune.",
+      "Thunder comes. Danger. He loses his valuables and climbs the nine hills. Do not chase them. In seven days they are recovered.",
+      "Thunder leaves him shaken. Shaken into caution, he acts and meets no calamity.",
+      "Thunder, and he sinks into the mud.",
+      "Thunder going and coming. Danger. Nothing at all is lost. The rites go on.",
+      "Thunder leaves him trembling, eyes darting. Setting out brings misfortune. The thunder strikes not him but his neighbor. No blame. Among allies by marriage there are words."
     ]
   },
   "100100": {
     "number": 52,
     "name": "艮",
+    "name_en": "Keeping Still (Mountain)",
     "judgment": "艮其背，不获其身，行其庭，不见其人，无咎。",
+    "judgment_en": "Keeping the back still, he does not feel his body. Walking in the courtyard, he does not see the people. No harm.",
     "lines": [
       "艮其趾，无咎，利永贞。",
       "艮其腓，不拯其随，其心不快。",
@@ -681,12 +1209,22 @@
       "艮其身，无咎。",
       "艮其辅，言有序，悔亡。",
       "敦艮，吉。"
+    ],
+    "lines_en": [
+      "Keeping the toes still. No harm. It is favorable to hold steadfast forever.",
+      "Keeping the calves still. He cannot lift the one he follows. His heart is not glad.",
+      "Keeping the waist still, the spine is wrenched. Danger smokes the heart.",
+      "Keeping the body still. No harm.",
+      "Keeping the jaws still. His words have order. Regret vanishes.",
+      "Stillness with a generous heart. Good fortune."
     ]
   },
   "110100": {
     "number": 53,
     "name": "渐",
+    "name_en": "Development",
     "judgment": "女归吉，利贞。",
+    "judgment_en": "A woman’s marriage brings good fortune. The divination is favorable.",
     "lines": [
       "鸿渐于干，小子厉，有言，无咎。",
       "鸿渐于磐，饮食衎衎，吉。",
@@ -694,12 +1232,22 @@
       "鸿渐于木，或得其桷，无咎。",
       "鸿渐于陵，妇三岁不孕，终莫之胜，吉。",
       "鸿渐于陆，其羽可用为仪，吉。"
+    ],
+    "lines_en": [
+      "The wild goose moves by degrees to the water’s edge. A young one finds fault, and there is talk. No harm.",
+      "The wild goose moves by degrees to the rocks. Eating and drinking in contentment. Good fortune.",
+      "The wild goose moves by degrees to dry land. The husband marches out and does not return. The wife is with child but does not give birth. Misfortune. It is favorable to ward off robbers.",
+      "The wild goose moves by degrees to the trees. It may find a flat branch. No harm.",
+      "The wild goose moves by degrees to the hill. For three years the wife does not conceive. In the end nothing can come between them. Good fortune.",
+      "The wild goose moves by degrees to the heights. Its feathers may be used for ceremony. Good fortune."
     ]
   },
   "001011": {
     "number": 54,
     "name": "归妹",
+    "name_en": "The Marrying Maiden",
     "judgment": "征凶，无攸利。",
+    "judgment_en": "Setting out brings misfortune. Nothing is favorable.",
     "lines": [
       "归妹以娣，跛能履，征吉。",
       "眇能视，利幽人之贞。",
@@ -707,12 +1255,22 @@
       "归妹愆期，迟归有时。",
       "帝乙归妹，其君之袂，不如其娣之袂良。月几望，吉。",
       "女承筐无实，士刲羊无血，无攸利。"
+    ],
+    "lines_en": [
+      "The maiden is married off as a secondary wife. The lame can still walk. Setting out brings good fortune.",
+      "The one-eyed can still see. The divination is favorable for a quiet person.",
+      "The maiden is married off hoping for more. She turns back and is married as a secondary wife.",
+      "The maiden lets the time for marriage pass. A late marriage waits for its time.",
+      "Emperor Yi gives his daughter in marriage. The sleeves of the bride are not as fine as those of her younger sister. The moon is nearly full. Good fortune.",
+      "The woman holds a basket, but there is nothing in it. The man stabs a sheep, but there is no blood. Nothing is favorable."
     ]
   },
   "001101": {
     "number": 55,
     "name": "丰",
+    "name_en": "Abundance",
     "judgment": "亨，王假之，勿忧，宜日中。",
+    "judgment_en": "Success. The king goes to the temple. Do not worry. Midday is the fitting time.",
     "lines": [
       "遇其配主，虽旬无咎，往有尚。",
       "丰其蔀，日中见斗，往得疑疾，有孚发若，吉。",
@@ -720,12 +1278,22 @@
       "丰其蔀，日中见斗，遇其夷主，吉。",
       "来章，有庆誉，吉。",
       "丰其屋，蔀其家，窥其户，阒其无人，三岁不觌，凶。"
+    ],
+    "lines_en": [
+      "He meets a master who is his match. Though they are equals, no harm. Going on wins esteem.",
+      "The great light is screened off. At midday the Dipper is seen. Going on brings suspicion. With sincerity that moves others, good fortune.",
+      "The great light is curtained off. At midday small stars are seen. He breaks his right arm. No harm.",
+      "The great light is screened off. At midday the Dipper is seen. He meets a master who is his equal. Good fortune.",
+      "A man of brilliance comes. There is celebration and praise. Good fortune.",
+      "He makes his house great and screens off his home. He peers through the door: silent, no one there. For three years he sees no one. Misfortune."
     ]
   },
   "101100": {
     "number": 56,
     "name": "旅",
+    "name_en": "The Wanderer",
     "judgment": "小亨，旅贞吉。",
+    "judgment_en": "Small success. For the traveler, holding steadfast brings good fortune.",
     "lines": [
       "旅琐琐，斯其所取灾。",
       "旅即次，怀其资，得童仆贞。",
@@ -733,12 +1301,22 @@
       "旅于处，得其资斧，我心不快。",
       "射雉一矢亡，终以誉命。",
       "鸟焚其巢，旅人先笑后号啕。丧牛于易，凶。"
+    ],
+    "lines_en": [
+      "The traveler is petty and mean. This is how he brings disaster on himself.",
+      "The traveler reaches an inn, his money on him, and gains a servant boy. Hold steadfast.",
+      "The traveler’s inn burns down and he loses his servant boy. The divination shows danger.",
+      "The traveler finds a place to stop and gains a sharp axe. My heart is not glad.",
+      "He shoots at a pheasant; one arrow is lost. In the end he wins praise and a charge.",
+      "The bird’s nest burns. The traveler first laughs, then wails. He loses his ox in a distant place. Misfortune."
     ]
   },
   "110110": {
     "number": 57,
     "name": "巽",
+    "name_en": "The Gentle (Wind)",
     "judgment": "小亨，利有攸往，利见大人。",
+    "judgment_en": "Small success. It is favorable to have somewhere to go. It is favorable to see the great person.",
     "lines": [
       "进退，利武人之贞。",
       "巽在床下，用史巫纷若，吉无咎。",
@@ -746,12 +1324,22 @@
       "悔亡，田获三品。",
       "贞吉悔亡，无不利。无初有终，先庚三日，后庚三日，吉。",
       "巽在床下，丧其资斧，贞凶。"
+    ],
+    "lines_en": [
+      "Advancing and retreating. It is favorable for a warrior to hold steadfast.",
+      "Yielding, down beneath the bed. Acting with the reverence of scribes and shamans brings good fortune. No harm.",
+      "Yielding with a frown. Trouble.",
+      "Regret vanishes. Three kinds of game are taken in the field.",
+      "The divination is auspicious. Regret vanishes. Nothing is unfavorable. No good beginning, but a good end. Three days before the geng day, three days after the geng day. Good fortune.",
+      "Yielding, down beneath the bed. He loses his sharp axe. Hold steadfast to guard against misfortune."
     ]
   },
   "011011": {
     "number": 58,
     "name": "兑",
+    "name_en": "The Joyous (Lake)",
     "judgment": "亨，利贞。",
+    "judgment_en": "Success. The divination is favorable.",
     "lines": [
       "和兑，吉。",
       "孚兑，吉，悔亡。",
@@ -759,12 +1347,22 @@
       "商兑，未宁，介疾有喜。",
       "孚于剥，有厉。",
       "引兑。"
+    ],
+    "lines_en": [
+      "Joy in harmony. Good fortune.",
+      "Joy in sincerity. Good fortune. Regret vanishes.",
+      "Coming in search of joy. Misfortune.",
+      "Joy is deliberated and there is no peace yet. Cut off what ails, and there is rejoicing.",
+      "Sincerity is being stripped away. There is danger.",
+      "Joy that entices."
     ]
   },
   "110010": {
     "number": 59,
     "name": "涣",
+    "name_en": "Dispersion",
     "judgment": "亨。王假有庙，利涉大川，利贞。",
+    "judgment_en": "Success. The king goes to the ancestral temple. It is favorable to cross the great river. The divination is favorable.",
     "lines": [
       "用拯马壮，吉。",
       "涣奔其机，悔亡。",
@@ -772,12 +1370,22 @@
       "涣其群，元吉。涣有丘，匪夷所思。",
       "涣汗其大号，涣王居，无咎。",
       "涣其血，去逖出，无咎。"
+    ],
+    "lines_en": [
+      "A strong horse comes to the rescue. Good fortune.",
+      "In the dispersal, he hurries to what supports him. Regret vanishes.",
+      "He disperses what is wrong in himself. No regret.",
+      "He disperses his own group. Supreme good fortune. Dispersal gathers into a hill. This is beyond what ordinary minds conceive.",
+      "His great command goes out like sweat. In the dispersal the king holds his place. No harm.",
+      "Dispersing worry, leaving fear far behind. No harm."
     ]
   },
   "010011": {
     "number": 60,
     "name": "节",
+    "name_en": "Limitation",
     "judgment": "亨。苦节不可贞。",
+    "judgment_en": "Success. Restraint that is bitter cannot be held to.",
     "lines": [
       "不出户庭，无咎。",
       "不出门庭，凶。",
@@ -785,12 +1393,22 @@
       "安节，亨。",
       "甘节，吉，往有尚。",
       "苦节，贞凶，悔亡。"
+    ],
+    "lines_en": [
+      "Not going out of the door and courtyard. No harm.",
+      "Not going out of the gate and courtyard. Misfortune.",
+      "No restraint, and then sighing. No harm.",
+      "Restraint that is at ease. Success.",
+      "Restraint that is sweet. Good fortune. Going on this way is accepted by others.",
+      "Restraint that is bitter. Hold steadfast to guard against misfortune. Regret vanishes."
     ]
   },
   "110011": {
     "number": 61,
     "name": "中孚",
+    "name_en": "Inner Truth",
     "judgment": "豚鱼吉，利涉大川，利贞。",
+    "judgment_en": "Inner sincerity reaches even pigs and fish. Good fortune. It is favorable to cross the great river. The divination is favorable.",
     "lines": [
       "虞吉，有它不燕。",
       "鸣鹤在阴，其子和之。我有好爵，吾与尔靡之。",
@@ -798,12 +1416,22 @@
       "月几望，马匹亡，无咎。",
       "有孚挛如，无咎。",
       "翰音登于天，贞凶。"
+    ],
+    "lines_en": [
+      "Resting in sincerity brings good fortune. Seeking something else, there is no peace.",
+      "A crane calls in the shade; its young answers. I have a fine goblet; I will share it with you.",
+      "He meets his enemy. Now he drums, now he stops. Now he weeps, now he sings.",
+      "The moon is nearly full. A horse goes missing. No harm.",
+      "Sincerity binds people together. No harm.",
+      "A bird’s cry rises to heaven. The divination is ominous."
     ]
   },
   "001100": {
     "number": 62,
     "name": "小过",
+    "name_en": "Small Exceeding",
     "judgment": "亨，利贞。可小事，不可大事。飞鸟遗之音，不宜上，宜下，大吉。",
+    "judgment_en": "Success. The divination is favorable. Small matters may be undertaken; great matters may not. A bird in flight leaves its cry behind. It should not go up; it should come down. Great good fortune.",
     "lines": [
       "飞鸟以凶。",
       "过其祖，遇其妣；不及其君，遇其臣，无咎。",
@@ -811,12 +1439,22 @@
       "无咎，弗过遇之。往厉必戒，勿用永贞。",
       "密云不雨，自我西郊，公弋取彼在穴。",
       "弗遇过之，飞鸟离之，凶，是谓灾眚。"
+    ],
+    "lines_en": [
+      "The bird flies on, and there is misfortune.",
+      "He passes his grandfather and meets his grandmother. He does not reach his lord; he meets him as a minister. No harm.",
+      "Do not go too far; guard against it. Otherwise someone may strike him down. Misfortune.",
+      "No blame. Not going too far, he meets it. Going on is dangerous: be warned. Do not hold to this forever.",
+      "Dense clouds, no rain, from our western outskirts. The duke shoots with a corded arrow and takes the one in the cave.",
+      "He does not meet it; he goes past it. The bird in flight is caught in the net. Misfortune. This is called disaster and calamity."
     ]
   },
   "010101": {
     "number": 63,
     "name": "既济",
+    "name_en": "After Completion",
     "judgment": "亨小，利贞，初吉终乱。",
+    "judgment_en": "Success even for the small. It is favorable to hold steadfast. Good fortune at the beginning, disorder at the end.",
     "lines": [
       "曳其轮，濡其尾，无咎。",
       "妇丧其茀，勿逐，七日得。",
@@ -824,12 +1462,22 @@
       "繻有衣袽，终日戒。",
       "东邻杀牛，不如西邻之禴祭，实受其福。",
       "濡其首，厉。"
+    ],
+    "lines_en": [
+      "He drags back the wheels. The tail gets wet. No harm.",
+      "The woman loses her carriage screen. Do not chase it. In seven days it is recovered.",
+      "The High Ancestor attacks the Gui region. After three years he conquers it. Do not employ petty people.",
+      "Fine clothes turn to rags. Be on guard all day long.",
+      "The neighbor in the east slaughters an ox. This does not equal the simple offering of the neighbor in the west, who truly receives the blessing.",
+      "The head gets wet. Danger."
     ]
   },
   "101010": {
     "number": 64,
     "name": "未济",
+    "name_en": "Before Completion",
     "judgment": "亨，小狐汔济，濡其尾，无攸利。",
+    "judgment_en": "Success. The little fox has almost crossed when its tail gets wet. Nothing is favorable.",
     "lines": [
       "濡其尾，吝。",
       "曳其轮，贞吉。",
@@ -837,6 +1485,14 @@
       "贞吉，悔亡，震用伐鬼方，三年有赏于大国。",
       "贞吉，无悔，君子之光，有孚，吉。",
       "有孚于饮酒，无咎，濡其首，有孚失是。"
+    ],
+    "lines_en": [
+      "The tail gets wet. Regrettable.",
+      "He drags back the wheels. The divination is auspicious.",
+      "Not yet across. Setting out brings misfortune. It is favorable to cross the great river.",
+      "The divination is auspicious. Regret vanishes. With the force of thunder he attacks the Gui region. After three years he is rewarded with a great state.",
+      "The divination is auspicious. No regret. The light of the noble one. There is sincerity. Good fortune.",
+      "Trusting, he drinks wine. No harm. The head gets wet. With too much trust, he loses what is right."
     ]
   }
 }
